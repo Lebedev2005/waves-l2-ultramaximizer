@@ -69,3 +69,4 @@ Check that the plugin is not bypassed and that your signal is actually reaching 
 Waves L2 Ultramaximizer is a product of Waves Audio Ltd. All trademarks belong to their respective owners. This page is an independent quick-start guide and is not affiliated with or endorsed by Waves Audio.
 
 <!-- m:bed769998a -->
+
